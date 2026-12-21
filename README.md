@@ -1,6 +1,6 @@
 # Portal de herramientas de ingeniería (IG)
 
-Una única dirección para abrir ESTIMA, HYDRA, ATLAS 3D, TORQUE, CIRSOC 102 y Gestor de Obra.
+Una única dirección para abrir ESTIMA, HYDRA, ATLAS 3D, TORQUE, CIRSOC 102, Gestor de Obra y Tanques agitados.
 
 ## Cómo publicarlo
 
@@ -11,7 +11,7 @@ Una única dirección para abrir ESTIMA, HYDRA, ATLAS 3D, TORQUE, CIRSOC 102 y G
 
 ## Archivos
 
-- `index.html`: portal completo, con estilos responsivos y enlaces a las seis herramientas.
+- `index.html`: portal completo, con estilos responsivos y enlaces a las siete herramientas.
 - `logos/*.svg`: logos vectoriales usados por la página.
 - `logos/*.png`: versiones PNG opcionales para accesos directos, presentaciones o favoritos.
 
